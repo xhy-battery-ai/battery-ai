@@ -12,10 +12,12 @@ env/
 .vscode/
 .idea/
 
-# 数据与输出（大文件不要传到 GitHub）
+# 数据（体积大、可脚本重新下载，不入库）
 data/
+
+# 输出图：figures/ 下的要入库（README 里要显示），其余忽略
 *.png
-!docs/*.png
+!figures/*.png
 
 # 系统
 .DS_Store
