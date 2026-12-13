@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# 环境
+.venv/
+env/
+*.egg-info/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 数据与输出（大文件不要传到 GitHub）
+data/
+*.png
+!docs/*.png
+
+# 系统
+.DS_Store
+Thumbs.db
