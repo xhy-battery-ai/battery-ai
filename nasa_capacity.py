@@ -21,7 +21,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 
 URL = "https://lemonergy.com/data/ageing/nasa-pcoe/cycles.csv"
-CELLS = ["B0005", "B0006", "B0007", "B0018"]  # 最经典的 4 块 18650，室温 24℃
+CELLS = ["B0005"]  # 最经典的 4 块 18650，室温 24℃
 
 ROOT = Path(__file__).resolve().parent
 RAW = ROOT / "data" / "nasa_pcoe_cycles.csv"
